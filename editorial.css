@@ -127,3 +127,14 @@
  .home-editorial .footer-bottom{flex-wrap:wrap;justify-content:center;gap:18px;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){.home-editorial *,.home-editorial *:before,.home-editorial *:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+.ed-services-note{grid-column:1;align-self:start;margin-top:8px;max-width:330px}
+.ed-services-note p{font-size:10px;line-height:1.8;color:var(--muted);margin:0 0 12px}
+.ed-services-note>a{font-size:8px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:5px}
+.ed-template-copy .ed-all-templates{margin:0 0 24px}
+.ed-template-label{font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+.ed-template h3.ed-noelia-title{font-family:var(--serif);font-size:25px;font-weight:500;margin:5px 0 10px}
+.ed-template-footer{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding-top:17px;border-top:1px solid var(--line)}
+.ed-template-footer .ed-under-link{margin:0}
+.ed-price span{display:block;font-family:var(--serif);font-size:28px;line-height:1}
+.ed-price small{display:block;margin-top:4px;font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:620px){.ed-services-note{margin-top:24px}.ed-template-footer{justify-content:flex-start}.ed-price{margin-left:auto;margin-right:auto}}
